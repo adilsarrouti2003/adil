@@ -1,0 +1,6 @@
+{
+  "name": "30 Days To First Client",
+  "description": "An interactive premium tracker designed for video editors to master client-acquisition and CapCut, track portfolios, and secure Upwork jobs in 30 days.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
